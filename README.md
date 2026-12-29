@@ -14,15 +14,15 @@ Windows 11 (Intel/AMD x64). The first installer is unsigned; Windows may display
 
 - **Island:** Always-on-top, frameless, pure-black OLED-friendly notch with a centred clock, Inter typography, elastic idle/hover/expanded transitions and automatic collapse when the pointer leaves.
 - **Navigation:** Five pages (dashboard, calendar, weather, timer and stopwatch), animated vertical scrolling and clickable colour-coded page dots.
-- **Clock and date:** Live clock, 12/24-hour format, date in the hover state, and a date card on the dashboard.
-- **Battery:** Live percentage and battery bar, charging indication in green, low-battery warning in red and Energy Saver indication in yellow/orange.
-- **Music:** Windows media-session integration (including compatible Apple Music and browser players), track/artist/album details, artwork with adaptive tint, elapsed and total time, previous/next, play/pause and click-to-seek or draggable progress when supported. An animated green waveform also acts as a hover-state play/pause control.
+- **Clock and date:** Live clock, 12/24-hour format, date in the hover state when no media session is shown, and a date card on the dashboard.
+- **Battery:** Live percentage and battery bar, green charging indication, white on-battery indication, yellow low-battery warning and amber Energy Saver indication.
+- **Music:** Windows media-session integration (including compatible Apple Music and browser players), track title, artist (or album), playback source and artwork with adaptive tint, elapsed and total time, previous/next, play/pause and click-to-seek or draggable progress when supported. A green waveform animates during playback and also acts as a hover-state play/pause control.
 - **Volume:** Draggable Windows master volume, mute/unmute and an outlined speaker icon with three level-dependent waves.
 - **Live activities:** Compact music, timer and stopwatch icons while active, with dedicated accents and direct shortcuts to the corresponding pages.
 - **Calendar:** Red-accented monthly view, previous/next month, date selection and a Today shortcut.
 - **Weather:** Search and save your own city, current conditions, day/night icons, temperature, feels-like temperature, humidity, wind, daily highs/lows, a five-day forecast and manual refresh, powered by Open-Meteo.
-- **Timer:** Custom hours, minutes and seconds, 1/5/15-minute presets, start/pause/resume/reset, progress bar and completion alert.
-- **Stopwatch:** Start/pause/resume/reset, tenths-of-a-second display, lap timing and split/time history.
+- **Timer:** Custom hours, minutes and seconds, 1/5/15-minute presets, start/pause/resume/reset, progress bar and a visual/audible completion alert.
+- **Stopwatch:** Start/pause/resume/reset, tenths-of-a-second display, lap timing with split and total times (four most recent laps displayed).
 - **Personalisation:** Centre/left/right positioning, local preferences, optional launch at Windows sign-in, optional subtle OLED pixel shift and tray controls for show/hide, settings and exit.
 - **Efficiency:** Optional low-resource mode, on-demand background polling and repainting, and single-instance protection.
 
@@ -42,36 +42,3 @@ Windows 11 (Intel/AMD x64). The first installer is unsigned; Windows may display
 | Calendar | Weather |
 |:---:|:---:|
 | <img src="https://github.com/user-attachments/assets/8d056a38-236c-4e51-81da-bc384b06a06d" alt="Calendar page" width="390"> | <img src="https://github.com/user-attachments/assets/e9472dbd-589a-4d3e-b297-431a43457e75" alt="Weather page" width="390"> |
-| **Timer** | **Stopwatch** |
-| <img src="https://github.com/user-attachments/assets/defe3c1d-5ede-43c8-8ecb-3cbb1af65084" alt="Timer page" width="390"> | <img src="https://github.com/user-attachments/assets/2065c1b5-d5e8-4d58-a5ec-894adf598470" alt="Stopwatch page" width="390"> |
-
-## Source code
-
-Read or download the application's source: [main.py](main.py).
-
-Weather uses Open-Meteo HTTPS requests for city searches and forecasts. Preferences are stored locally.
-
-See [CHANGELOG.md](CHANGELOG.md) for changes in each release.
-
-## Performance
-
-These are preliminary observations reported by the developer on the test laptop, **with low-resource mode disabled**. They are Task Manager observations, not controlled benchmarks.
-
-| Metric | Observed value |
-|---|---:|
-| Idle RAM, after settling | 37.9 MB |
-| Active RAM | 43.2 MB |
-| Idle CPU | 0–0.3% |
-| Highest observed CPU during interaction | 1.9% |
-| Initial memory (before settling) | 64 MB |
-
-Resource use will vary with system configuration, media sources and usage. Battery draw and memory-leak resistance have not been established by controlled long-term testing.
-
-## Licence and credits
-
-The original Desktop Island code, documentation and app icon are offered under the [MIT licence](LICENSE). Bundled third-party materials retain their own licences. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
-
-- Created by Sayed Masuk Ahmed.
-- Powered by Python, Qt for Python, Windows Runtime, Pycaw and Windows UI Automation.
-- Typeface: Inter, under the SIL Open Font License 1.1.
-- Weather data: [Open-Meteo](https://open-meteo.com/) (CC BY 4.0; free hosted API is for non-commercial use under its terms).
