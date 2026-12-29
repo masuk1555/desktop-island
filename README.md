@@ -6,6 +6,8 @@ A lightweight desktop utility for Windows 11, featuring a compact, animated isla
 
 ## Download
 
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/masuk1555/desktop-island/releases)
+
 Download `DesktopIslandSetup.exe` from [Releases](../../releases) when the preview is published. Run the installer and follow the prompts. No separate Python installation is required.
 
 Windows 11 (Intel/AMD x64). The first installer is unsigned; Windows may display a reputation warning. Verify the release and SHA-256 checksum before installing.
