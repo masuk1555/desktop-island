@@ -51,5 +51,3 @@ The original Desktop Island code, documentation and app icon are offered under t
 - Powered by Python, Qt for Python, Windows Runtime, Pycaw and Windows UI Automation.
 - Typeface: Inter, under the SIL Open Font License 1.1.
 - Weather data: [Open-Meteo](https://open-meteo.com/) (CC BY 4.0; free hosted API is for non-commercial use under its terms).
-
-Desktop Island is an independent project and is not affiliated with Apple, Google or Microsoft.
